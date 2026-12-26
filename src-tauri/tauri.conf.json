@@ -14,8 +14,8 @@
     "windows": [
       {
         "title": "lunora",
-        "width": 340,
-        "height": 145,
+        "width": 210,
+        "height": 120,
         "center": true,
         "resizable": false,
         "decorations": false,
