@@ -1,0 +1,71 @@
+.clock {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+
+  gap: 10px;
+  padding: 10px 14px;
+
+  user-select: none;
+  cursor: grab;
+}
+
+.clock:active {
+  cursor: grabbing;
+}
+
+.clock__time-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.clock__time {
+  color: var(--color-text);
+  font-size: clamp(54px, 20vw, 68px);
+  font-weight: 750;
+  letter-spacing: -3px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+
+  text-shadow: 0 2px 28px var(--color-glow);
+}
+
+.clock__period {
+  color: var(--color-accent);
+  font-size: 21px;
+  font-weight: 650;
+}
+
+.clock__date-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  white-space: nowrap;
+}
+
+.clock__date {
+  color: var(--color-muted);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.clock__line {
+  width: 24px;
+  height: 2px;
+  flex-shrink: 0;
+  border-radius: 10px;
+
+  background: linear-gradient(90deg, transparent, var(--color-accent));
+}
+
+.clock__line:last-child {
+  transform: rotate(180deg);
+}

@@ -1,0 +1,14 @@
+
+:root {
+  font-family:
+    "Segoe UI Variable",
+    "Segoe UI",
+    Inter,
+    sans-serif;
+
+  --color-text: #f8f6ff;
+  --color-muted: #e5dcf7;
+  --color-accent: #c3a5ff;
+
+  --color-glow: rgba(166, 127, 255, 0.18);
+}
